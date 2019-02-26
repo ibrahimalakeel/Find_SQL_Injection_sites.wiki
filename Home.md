@@ -9,3 +9,6 @@
 1. `pip install google`
 
 1. `pip install beautifulsoup4`
+
+
+Then run the script
